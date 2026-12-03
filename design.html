@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Image — Thursday 3 December 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #e8e2d2; }
+  body { font-family: "DejaVu Sans", sans-serif; color: #161513; }
+  .page {
+    width: 1024px; height: 1024px; margin: 0 auto; background: #f7f2e6;
+    padding: 10px 16px 8px; display: flex; flex-direction: column;
+    border-left: 1px solid #c9c0a8; border-right: 1px solid #c9c0a8;
+  }
+  .topbar {
+    height: 24px; background: #161513; color: #f7f2e6;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0 10px; font-size: 11px; letter-spacing: 2.5px; font-weight: bold;
+  }
+  .mast {
+    font-family: "DejaVu Serif", serif; font-size: 52px; font-weight: 900;
+    text-align: center; line-height: 1.05; padding-top: 3px; letter-spacing: 1px;
+  }
+  .rule { height: 5px; background: #a31621; margin: 4px 0 0; }
+  .rule2 { height: 2px; background: #161513; margin: 2px 0 5px; }
+  .stats {
+    text-align: center; font-size: 12.5px; font-weight: bold; letter-spacing: 0.6px;
+    padding: 2px 0 5px; border-bottom: 1px solid #161513;
+  }
+  .stats b { color: #a31621; }
+  .kicker { font-size: 10px; font-weight: bold; letter-spacing: 1.5px; color: #a31621; }
+  .src { font-size: 9.5px; color: #5a5346; font-style: italic; }
+  .status { font-size: 9.5px; color: #1d4d1f; font-weight: bold; }
+
+  /* Lead story */
+  .lead {
+    display: flex; gap: 12px; padding: 8px 0 7px; border-bottom: 2px solid #161513;
+  }
+  .lead .scene { flex: 0 0 300px; height: 132px; background: #e9dfc6; border: 1px solid #b7ab8c; }
+  .lead .text { flex: 1; }
+  .lead h2 { font-family: "DejaVu Serif", serif; font-size: 27px; line-height: 1.12; margin: 3px 0 5px; }
+  .lead p { font-size: 12.5px; line-height: 1.45; }
+  .lead .meta { margin-top: 5px; }
+
+  /* Three secondary headlines */
+  .second { display: flex; gap: 12px; padding: 6px 0; border-bottom: 1px solid #161513; }
+  .second article { flex: 1; display: flex; gap: 8px; }
+  .second article + article { border-left: 1px solid #b7ab8c; padding-left: 12px; }
+  .second .scene { flex: 0 0 70px; height: 70px; background: #e9dfc6; border: 1px solid #b7ab8c; }
+  .second h3 { font-family: "DejaVu Serif", serif; font-size: 14.5px; line-height: 1.15; margin: 2px 0 3px; }
+  .second p { font-size: 10.5px; line-height: 1.35; }
+
+  /* Six panel grid */
+  .grid { display: flex; flex-wrap: wrap; padding: 6px 0 4px; border-bottom: 1px solid #161513; }
+  .grid article {
+    flex: 0 0 33.333%; display: flex; gap: 7px; padding: 4px 8px 4px 0;
+  }
+  .grid article:nth-child(3n+2), .grid article:nth-child(3n+3) { padding-left: 8px; border-left: 1px solid #d8cfb6; }
+  .grid article:nth-child(n+4) { border-top: 1px solid #d8cfb6; }
+  .grid .scene { flex: 0 0 58px; height: 58px; background: #e9dfc6; border: 1px solid #b7ab8c; }
+  .grid h3 { font-family: "DejaVu Serif", serif; font-size: 12.5px; line-height: 1.15; margin: 1px 0 2px; }
+  .grid p { font-size: 10px; line-height: 1.3; }
+
+  /* Briefs */
+  .briefs { padding: 6px 0 4px; }
+  .briefs h2 {
+    font-size: 12px; letter-spacing: 2px; text-align: center;
+    border-bottom: 2px solid #161513; padding-bottom: 2px; margin-bottom: 4px;
+  }
+  .briefs h2 span { color: #a31621; }
+  .briefs ol { list-style: none; columns: 3; column-gap: 18px; }
+  .briefs li {
+    font-size: 10px; line-height: 1.3; margin-bottom: 3px;
+    break-inside: avoid; padding-left: 18px; text-indent: -18px;
+  }
+  .briefs li b.n { color: #a31621; }
+  .briefs li .src { font-size: 9px; }
+
+  /* Timeline */
+  .timeline { border-top: 2px solid #161513; margin-top: auto; padding-top: 4px; }
+  .timeline h2 { font-size: 11px; letter-spacing: 2px; margin-bottom: 3px; }
+  .timeline .bar { position: relative; height: 24px; background: #e9dfc6; border: 1px solid #b7ab8c; }
+  .timeline .tick { position: absolute; top: 0; bottom: 0; width: 1px; background: #a31621; }
+  .timeline .lbl { position: absolute; top: 2px; font-size: 9.5px; font-weight: bold; white-space: nowrap; }
+  .timeline .lbl small { display: block; font-weight: normal; font-size: 9px; color: #5a5346; }
+
+  footer {
+    margin-top: 3px; padding-top: 3px; border-top: 1px solid #161513;
+    font-size: 9.5px; line-height: 1.3; color: #3d382e; text-align: center;
+  }
+  footer b { color: #a31621; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topbar"><span>THE WORLD IN ONE IMAGE</span><span>EARLY EDITION &middot; THURSDAY 3 DECEMBER 2026</span></div>
+  <h1 class="mast">THURSDAY 3 DECEMBER 2026</h1>
+  <div class="rule"></div><div class="rule2"></div>
+  <div class="stats"><b>43 STORIES</b> &middot; 16 COUNTRIES &middot; 10 FIELDS &middot; COVERAGE TO ~01:00 UTC &middot; SOURCE + STATUS ON EVERY STORY</div>
+
+  <!-- LEAD -->
+  <section class="lead">
+    <svg class="scene" viewBox="0 0 300 132" role="img" aria-label="Armoured train arriving in Beijing">
+      <rect width="300" height="132" fill="#dfe8ee"/>
+      <rect y="96" width="300" height="36" fill="#7a6a4f"/>
+      <rect y="92" width="300" height="4" fill="#3a332a"/>
+      <g><rect x="14" y="58" width="60" height="34" fill="#a31621"/><rect x="20" y="64" width="12" height="10" fill="#f7f2e6"/><rect x="36" y="64" width="12" height="10" fill="#f7f2e6"/><rect x="52" y="64" width="12" height="10" fill="#f7f2e6"/><circle cx="28" cy="94" r="6" fill="#161513"/><circle cx="60" cy="94" r="6" fill="#161513"/></g>
+      <g><rect x="86" y="66" width="200" height="26" fill="#c8b06a"/><rect x="94" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="116" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="138" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="160" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="182" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="204" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="226" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="248" y="72" width="14" height="12" fill="#5a3d1e"/><rect x="270" y="72" width="8" height="12" fill="#5a3d1e"/><circle cx="104" cy="94" r="6" fill="#161513"/><circle cx="150" cy="94" r="6" fill="#161513"/><circle cx="196" cy="94" r="6" fill="#161513"/><circle cx="242" cy="94" r="6" fill="#161513"/><circle cx="272" cy="94" r="6" fill="#161513"/></g>
+      <g><rect x="118" y="18" width="64" height="30" fill="#8c2f39"/><polygon points="110,48 190,48 150,26" fill="#6d2129"/><rect x="146" y="34" width="8" height="14" fill="#f7f2e6"/></g>
+      <text x="150" y="14" font-size="10" font-weight="bold" text-anchor="middle" fill="#161513" font-family="DejaVu Sans, sans-serif">BEIJING &middot; TIANJIN</text>
+    </svg>
+    <div class="text">
+      <div class="kicker">LEAD &middot; CHINA &middot; DIPLOMACY</div>
+      <h2>Kim wraps up first state visit to China in 44 years</h2>
+      <p>North Korea&rsquo;s Kim Jong Un ends a three-day state visit &mdash; his first as leader &mdash; after summit talks, a 21-gun welcome and tea at Zhongnanhai with Xi Jinping. Pyongyang&rsquo;s KCNA reports on Thursday the two leaders were &ldquo;satisfied&rdquo; with their efforts; Kim toured Tianjin and is expected home today.</p>
+      <div class="meta"><span class="src">Sources: KCNA / AP / Reuters &mdash; reported 3 Dec</span> &nbsp;<span class="status">STATUS: VISIT ENDS TODAY</span></div>
+    </div>
+  </section>
+
+  <!-- SECONDARY -->
+  <section class="second">
+    <article>
+      <svg class="scene" viewBox="0 0 74 74" role="img" aria-label="Scales of justice">
+        <rect width="74" height="74" fill="#e9dfc6"/><rect x="34" y="12" width="6" height="44" fill="#5a5346"/><rect x="22" y="56" width="30" height="4" fill="#5a5346"/><rect x="14" y="16" width="46" height="4" fill="#5a5346"/><line x1="18" y1="20" x2="10" y2="34" stroke="#5a5346" stroke-width="2"/><line x1="18" y1="20" x2="26" y2="34" stroke="#5a5346" stroke-width="2"/><path d="M6 34 h20 l-4 8 h-12 z" fill="#a31621"/><line x1="56" y1="20" x2="48" y2="34" stroke="#5a5346" stroke-width="2"/><line x1="56" y1="20" x2="64" y2="34" stroke="#5a5346" stroke-width="2"/><path d="M44 34 h20 l-4 8 h-12 z" fill="#a31621"/><circle cx="37" cy="10" r="4" fill="#a31621"/>
+      </svg>
+      <div>
+        <div class="kicker">USA &middot; JUSTICE</div>
+        <h3>Firing squad due today at Fort Hood</h3>
+        <p>Appeals court clears the way for Nidal Hasan&rsquo;s execution, 13:00 CT &mdash; the US military&rsquo;s first since 1961. <span class="src">AP &mdash; 3 Dec</span> <span class="status">SCHEDULED 19:00 UTC</span></p>
+      </div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 74 74" role="img" aria-label="US Capitol dome">
+        <rect width="74" height="74" fill="#dfe8ee"/><path d="M37 8 L44 20 H30 Z" fill="#5a5346"/><rect x="24" y="20" width="26" height="8" fill="#8c8574"/><rect x="20" y="28" width="34" height="6" fill="#8c8574"/><rect x="14" y="34" width="46" height="8" fill="#b7ab8c"/><rect x="10" y="42" width="54" height="6" fill="#8c8574"/><rect x="6" y="48" width="62" height="14" fill="#d8cfb6"/><rect x="16" y="52" width="6" height="10" fill="#5a5346"/><rect x="34" y="52" width="6" height="10" fill="#5a5346"/><rect x="52" y="52" width="6" height="10" fill="#5a5346"/>
+      </svg>
+      <div>
+        <div class="kicker">USA &middot; TECHNOLOGY</div>
+        <h3>Huang testifies in public today</h3>
+        <p>Nvidia chief Jensen Huang faces the Senate Banking Committee over chips reaching China and the Megaspeed spy affair. <span class="src">AP / Reuters &mdash; 3 Dec</span> <span class="status">TODAY</span></p>
+      </div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 74 74" role="img" aria-label="Victoria Cross medal">
+        <rect width="74" height="74" fill="#e9dfc6"/><polygon points="37,8 44,22 59,22 47,31 51,46 37,37 23,46 27,31 15,22 30,22" fill="#a31621"/><circle cx="37" cy="52" r="11" fill="#c8b06a" stroke="#8c6d1f" stroke-width="2"/><text x="37" y="57" font-size="12" font-weight="bold" text-anchor="middle" fill="#5a3d1e" font-family="DejaVu Sans, sans-serif">VC</text>
+      </svg>
+      <div>
+        <div class="kicker">AUSTRALIA &middot; HONOURS</div>
+        <h3>Victoria Cross awarded in Canberra</h3>
+        <p>Governor-General Sam Mostyn presents the VC to Sergeant David Anthony Hore at the Australian War Memorial. <span class="src">Australia Issue &mdash; 3 Dec</span> <span class="status">TODAY</span></p>
+      </div>
+    </article>
+  </section>
+
+  <!-- GRID OF SIX -->
+  <section class="grid">
+    <article>
+      <svg class="scene" viewBox="0 0 62 62" role="img" aria-label="Cricket bat and ball">
+        <rect width="62" height="62" fill="#dce8d2"/><rect x="26" y="6" width="10" height="34" rx="3" fill="#c8b06a" transform="rotate(24 31 23)"/><circle cx="44" cy="44" r="9" fill="#a31621"/><path d="M38 40 q6 4 12 8" stroke="#f7f2e6" stroke-width="1.5" fill="none"/>
+      </svg>
+      <div><div class="kicker">SPORT &middot; CRICKET</div><h3>Marsh 105 as Australia beat England by 33</h3><p>Second T20 hundred in Canberra; 5th T20I. <span class="src">Australia Issue</span></p></div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 62 62" role="img" aria-label="Rising stock chart">
+        <rect width="62" height="62" fill="#e9dfc6"/><polyline points="6,50 18,42 28,46 40,28 54,14" stroke="#1d4d1f" stroke-width="3" fill="none"/><polygon points="54,14 48,14 54,20" fill="#1d4d1f"/><rect x="8" y="52" width="46" height="2" fill="#5a5346"/>
+      </svg>
+      <div><div class="kicker">MARKETS &middot; TOKYO</div><h3>Nikkei opens +0.3% at 60,832.90</h3><p>Banks and metals lead; yen near 160. <span class="src">TradingView / DJ &mdash; 00:01 UTC</span></p></div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 62 62" role="img" aria-label="Globe with location pins">
+        <rect width="62" height="62" fill="#dfe8ee"/><circle cx="31" cy="31" r="24" fill="#9db98a"/><path d="M14 26 q10 -8 20 -2 q10 4 12 12 q-8 10 -20 8 q-12 -4 -12 -18" fill="#6d8f5f"/><circle cx="24" cy="22" r="3" fill="#a31621"/><circle cx="40" cy="38" r="3" fill="#a31621"/><circle cx="34" cy="16" r="3" fill="#a31621"/>
+      </svg>
+      <div><div class="kicker">LAW &middot; HONG KONG</div><h3>INTERPOL votes on fugitive tracking</h3><p>94th General Assembly closes with the vote today. <span class="src">China News</span></p></div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 62 62" role="img" aria-label="Face mask">
+        <rect width="62" height="62" fill="#e9dfc6"/><path d="M12 24 h38 v18 q-19 10 -38 0 z" fill="#7fa3c8"/><line x1="12" y1="28" x2="4" y2="22" stroke="#5a5346" stroke-width="2"/><line x1="12" y1="38" x2="4" y2="44" stroke="#5a5346" stroke-width="2"/><line x1="50" y1="28" x2="58" y2="22" stroke="#5a5346" stroke-width="2"/><line x1="50" y1="38" x2="58" y2="44" stroke="#5a5346" stroke-width="2"/>
+      </svg>
+      <div><div class="kicker">HEALTH &middot; BRITAIN</div><h3>NHS hospitals bring back masks</h3><p>England and Scotland wards act as flu admissions surge. <span class="src">UK Issue</span></p></div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 62 62" role="img" aria-label="Parliament building">
+        <rect width="62" height="62" fill="#e9dfc6"/><polygon points="31,8 52,26 10,26" fill="#8c8574"/><rect x="14" y="28" width="34" height="6" fill="#8c8574"/><rect x="18" y="36" width="4" height="16" fill="#5a5346"/><rect x="29" y="36" width="4" height="16" fill="#5a5346"/><rect x="40" y="36" width="4" height="16" fill="#5a5346"/><rect x="12" y="52" width="38" height="4" fill="#5a5346"/>
+      </svg>
+      <div><div class="kicker">POLITICS &middot; INDIA</div><h3>Rajya Sabha takes up delimitation bills</h3><p>850-seat House and 33% women&rsquo;s quota move to the upper house. <span class="src">TOI / PIB</span></p></div>
+    </article>
+    <article>
+      <svg class="scene" viewBox="0 0 62 62" role="img" aria-label="Two flags shaking hands">
+        <rect width="62" height="62" fill="#dfe8ee"/><rect x="10" y="12" width="20" height="13" fill="#a31621"/><rect x="10" y="25" width="20" height="12" fill="#f7f2e6"/><rect x="32" y="12" width="20" height="13" fill="#c8b06a"/><rect x="32" y="25" width="20" height="12" fill="#a31621"/><path d="M18 40 q13 -8 26 0" stroke="#5a5346" stroke-width="3" fill="none"/>
+      </svg>
+      <div><div class="kicker">DIPLOMACY &middot; SE ASIA</div><h3>Wong visits Ho Chi Minh City today</h3><p>Singapore PM co-chairs the 3rd Annual Leaders&rsquo; Meeting with Vietnam. <span class="src">Singapore News</span></p></div>
+    </article>
+  </section>
+
+  <!-- BRIEFS -->
+  <section class="briefs">
+    <h2>THE DAY IN BRIEF &mdash; <span>33 MORE STORIES</span>, SOURCE ON EACH</h2>
+    <ol>
+      <li><b class="n">1.</b> <b>Virgin Australia cabin crew reach pay deal</b> while rival union prepares strike. <span class="src">Australia Issue</span></li>
+      <li><b class="n">2.</b> <b>Power prices could rise 20% by 2036</b> without new renewables, AEMC warns. <span class="src">Australia Issue</span></li>
+      <li><b class="n">3.</b> <b>AI tool forecasts bluebottle stings</b> at 254 east-coast beaches. <span class="src">Australia Issue</span></li>
+      <li><b class="n">4.</b> <b>Police probe suspected murder-suicide</b> after woman found near Wedding Cake Rock, two children dead in Riverwood. <span class="src">Australia Issue</span></li>
+      <li><b class="n">5.</b> <b>Jury convicts mother of murder</b> by reckless indifference in baby death case. <span class="src">Australia Issue</span></li>
+      <li><b class="n">6.</b> <b>Man arrested over shooting of boxing coach</b> in Sydney car park. <span class="src">Australia Issue</span></li>
+      <li><b class="n">7.</b> <b>ITZY to release best album ALL IN on 22 Dec</b>, five years after Japan debut. <span class="src">Japan Issue</span></li>
+      <li><b class="n">8.</b> <b>Korean prosecutors probe student</b> for cheating at three university entrance exams. <span class="src">Korea News</span></li>
+      <li><b class="n">9.</b> <b>Korean officer arrested</b> after stealing car while drunk and crashing into ditch. <span class="src">Korea News</span></li>
+      <li><b class="n">10.</b> <b>NZ gas shortfall could cost $2bn and 10,000 jobs</b> by 2035, industry warns. <span class="src">NZ News</span></li>
+      <li><b class="n">11.</b> <b>Minors and guardians arrested in Heraklion</b> over 14 thefts from cars and canteens. <span class="src">News Greece</span></li>
+      <li><b class="n">12.</b> <b>Qatar and Kuwait foundations sign</b> strategic Gulf research partnership. <span class="src">News Kuwait</span></li>
+      <li><b class="n">13.</b> <b>Oslo hospital turns away 50 pregnant women a week</b> over capacity. <span class="src">News Norway</span></li>
+      <li><b class="n">14.</b> <b>Colombia: Jimmy Mart&iacute;nez surrenders</b>, president announces. <span class="src">Colombia News</span></li>
+      <li><b class="n">15.</b> <b>Student stabbed near Shalimar Bagh metro</b> after school dispute. <span class="src">India Issue</span></li>
+      <li><b class="n">16.</b> <b>Hanuman Ansh passes &#8377;450 crore</b> worldwide, faces backlash after OTT release. <span class="src">India Issue</span></li>
+      <li><b class="n">17.</b> <b>Chinese tech giants shift Nvidia spending</b> to domestic suppliers amid US curbs. <span class="src">China News</span></li>
+      <li><b class="n">18.</b> <b>Hong Kong top-talent visa holders earn HK$40,000 a month</b>, nearly double the average wage. <span class="src">China News</span></li>
+      <li><b class="n">19.</b> <b>Beijing backs long-term capital</b> to steady markets, State Council meeting says. <span class="src">China News</span></li>
+      <li><b class="n">20.</b> <b>Cross-border hospital bills settle in minutes</b> under new Greater Bay Area payment system. <span class="src">China News</span></li>
+      <li><b class="n">21.</b> <b>TfL releases Christmas travel plans</b> for London. <span class="src">UK Issue</span></li>
+      <li><b class="n">22.</b> <b>GCSE &lsquo;modern text&rsquo; redefined to start in 1960</b>. <span class="src">UK Issue</span></li>
+      <li><b class="n">23.</b> <b>16 of 20 England river swimming spots rated poor</b> for water quality. <span class="src">UK Issue</span></li>
+      <li><b class="n">24.</b> <b>Police apologise after coroner rules 1984 death murder</b>, not suicide. <span class="src">UK Issue</span></li>
+      <li><b class="n">25.</b> <b>Rosebank oil field decision still undecided</b>; likely postponed to 2027. <span class="src">UK Issue</span></li>
+      <li><b class="n">26.</b> <b>Disability benefit cuts could cost households &pound;2,000+ a month</b>, charity warns. <span class="src">UK Issue</span></li>
+      <li><b class="n">27.</b> <b>Miliband summons Chinese ambassador</b> over alleged stun weapon use. <span class="src">UK Issue</span></li>
+      <li><b class="n">28.</b> <b>Two savers win &pound;1m each</b> in December Premium Bonds draw; &pound;503m paid out. <span class="src">UK Issue</span></li>
+      <li><b class="n">29.</b> <b>BBC chief: streaming fee changes will not alter funding</b>. <span class="src">UK Issue</span></li>
+      <li><b class="n">30.</b> <b>Panel backs red card against Man Utd</b> despite ban being overturned. <span class="src">UK Issue</span></li>
+      <li><b class="n">31.</b> <b>Dentist accused of murdering wife</b> in Wolverhampton. <span class="src">UK Issue</span></li>
+      <li><b class="n">32.</b> <b>Supreme Court rejects appeal</b> to cut minimum term for murder killer. <span class="src">UK Issue</span></li>
+      <li><b class="n">33.</b> <b>Timah Partners appoints ex-Samsung executive</b> Sangho Jo to advisory board. <span class="src">Singapore News</span></li>
+    </ol>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline">
+    <h2>THURSDAY 3 DECEMBER &mdash; UTC TIMELINE &middot; ALL TIMES UTC</h2>
+    <div class="bar">
+      <div class="tick" style="left:2%"></div><div class="lbl" style="left:2.5%">00:01<small>Nikkei opens +0.3%</small></div>
+      <div class="tick" style="left:22%"></div><div class="lbl" style="left:22.5%">00:22<small>AP: Xi&ndash;Kim &ldquo;satisfied&rdquo;</small></div>
+      <div class="tick" style="left:42%"></div><div class="lbl" style="left:42.5%">~01:00<small>This edition closes</small></div>
+      <div class="tick" style="left:62%"></div><div class="lbl" style="left:62.5%">Daytime Asia<small>Rajya Sabha &middot; Wong &middot; INTERPOL vote</small></div>
+      <div class="tick" style="left:82%"></div><div class="lbl" style="left:82.5%">19:00<small>Hasan execution due</small></div>
+    </div>
+  </section>
+
+  <footer><b>DATE CHECK:</b> every story above happened, or was first reported, on Thursday 3 December 2026 in some time zone. Deliberately left out: the Mauritania boat (1 Dec), the Myanmar bus crash (29 Nov), the UN Lebanon report (1 Dec), the Caine and Buffett deaths (1&ndash;2 Dec) and the Alaska quake (30 Nov). &ldquo;Today&rdquo; and &ldquo;scheduled&rdquo; mean 3 December; nothing later is shown as fact.</footer>
+
+</div>
+</body>
+</html>
